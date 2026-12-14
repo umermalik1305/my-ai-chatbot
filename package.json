@@ -1,0 +1,22 @@
+{
+  "name": "my-ai-chatbot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js",
+    "test:gemini": "node test-gemini.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@google/genai": "^3.9.0",
+    "dotenv": "^18.0.10",
+    "express": "^4.21.2",
+    "marked": "^18.4.1",
+    "sanitize-html": "^2.18.2"
+  }
+}

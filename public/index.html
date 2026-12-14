@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#09090f">
+    <title>My AI | Intelligent Assistant</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+
+<div class="app-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-icon">✦</div>
+            <div>
+                <h2>My AI</h2>
+                <span>INTELLIGENCE STUDIO</span>
+            </div>
+        </div>
+
+        <button id="new-chat" class="new-chat-btn">
+            <span>＋</span> New conversation
+        </button>
+
+        <div class="sidebar-section">
+            <p class="sidebar-label">WORKSPACE</p>
+            <div class="sidebar-item active">
+                <span>◈</span> AI Assistant
+            </div>
+            <div class="sidebar-item">
+                <span>⌘</span> Explore
+            </div>
+        </div>
+
+        <div class="sidebar-bottom">
+            <div class="profile-card">
+                <div class="profile-avatar">AI</div>
+                <div class="profile-info">
+                    <strong>Personal Assistant</strong>
+                    <span>Gemini Powered</span>
+                </div>
+                <span class="status-dot"></span>
+            </div>
+        </div>
+
+    </aside>
+
+    <!-- MAIN APPLICATION -->
+    <main class="main-content">
+
+        <header class="top-header">
+            <div class="header-context">
+                <span class="online-indicator"></span>
+                <span>AI ASSISTANT</span>
+                <span class="header-divider">/</span>
+                <span class="header-muted">Workspace</span>
+            </div>
+
+            <button id="theme-toggle" class="theme-toggle">
+                ☼ Light mode
+            </button>
+        </header>
+
+        <!-- CHAT -->
+        <section class="chat-area" id="chat-messages">
+
+            <div class="welcome-section">
+
+                <div class="orb-container">
+                    <div class="orb-ring ring-one"></div>
+                    <div class="orb-ring ring-two"></div>
+                    <div class="ai-orb">
+                        <span>✦</span>
+                    </div>
+                </div>
+
+                <div class="welcome-eyebrow">
+                    YOUR PERSONAL INTELLIGENCE
+                </div>
+
+                <h1>
+                    Think bigger.<br>
+                    <span>Create smarter.</span>
+                </h1>
+
+                <p class="welcome-description">
+                    An intelligent assistant designed to help you
+                    explore ideas, solve problems and get things done.
+                </p>
+
+                <div class="suggestion-grid">
+
+                    <button class="suggestion-card" type="button"
+                        data-prompt="Explain a difficult topic in simple words.">
+                        <span class="suggestion-icon">✧</span>
+                        <strong>Learn something</strong>
+                        <small>Understand complex topics</small>
+                    </button>
+
+                    <button class="suggestion-card" type="button"
+                        data-prompt="Help me brainstorm some creative ideas.">
+                        <span class="suggestion-icon">◇</span>
+                        <strong>Brainstorm ideas</strong>
+                        <small>Discover new possibilities</small>
+                    </button>
+
+                    <button class="suggestion-card" type="button"
+                        data-prompt="Help me write something professional.">
+                        <span class="suggestion-icon">⌘</span>
+                        <strong>Write something</strong>
+                        <small>Create polished content</small>
+                    </button>
+
+                    <button class="suggestion-card" type="button"
+                        data-prompt="Help me solve a problem step by step.">
+                        <span class="suggestion-icon">⌁</span>
+                        <strong>Solve a problem</strong>
+                        <small>Find clear solutions</small>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- MESSAGE COMPOSER -->
+        <div class="composer-wrapper">
+
+            <form id="chat-form" class="composer">
+
+                <textarea
+                    id="message-input"
+                    placeholder="Ask anything. Explore your ideas..."
+                    rows="1"
+                    required
+                ></textarea>
+
+                <div class="composer-footer">
+                    <span class="composer-hint">
+                        AI can make mistakes. Verify important information.
+                    </span>
+
+                    <button id="send-button" type="submit">
+                        <span>Send</span>
+                        <span>↑</span>
+                    </button>
+                </div>
+
+            </form>
+
+            <p class="footer-caption">
+                POWERED BY GOOGLE GEMINI
+            </p>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="/app.js"></script>
+</body>
+</html>
